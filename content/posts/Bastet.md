@@ -1,6 +1,6 @@
 ---
 title: "Therapy for Bastet"
-date: 2026-11-05
+date: 2024-02-20
 summary: "A story"
 draft: false
 categories: ["Prose"]

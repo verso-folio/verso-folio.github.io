@@ -1,6 +1,6 @@
 ---
 title: "All text is ostensive"
-date: 2026-11-03
+date: 2026-07-30
 summary: "An essay"
 draft: false
 categories: ["Essays"]

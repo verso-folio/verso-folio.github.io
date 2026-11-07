@@ -1,7 +1,7 @@
 ---
 
 title: "Reading Kazantzakis"
-date: 2026-11-05
+date: 2024-02-25
 summary: "A poem"
 draft: false
 categories: ["Poems"]

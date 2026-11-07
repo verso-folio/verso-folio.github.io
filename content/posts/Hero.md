@@ -1,6 +1,6 @@
 ---
 title: "Hypocrisy and heroism"
-date: 2026-11-03
+date: 2025-10-09
 summary: "An essay"
 draft: false
 categories: ["Essays"]

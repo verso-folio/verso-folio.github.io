@@ -1,0 +1,31 @@
+---
+title: "On fantasy"
+date: 2025-07-06
+summary: "An essay"
+draft: false
+categories: ["Essays"]
+---
+
+Right now fantasy stories are mostly conceived of as popular romantasy sagas I don’t need to tell you about. Twenty years ago fantasy meant swords and sorcery with a dark edgy twist. Before that it meant swords and sorcery sans twist. And before that it was Lord of the Rings, Gormenghast, before that Lord Dunsany, before that Alfred Kubin’s *The Other Side*, Chambers’ *The King In Yellow*, the fin-de-siecle Decadents and Symbolists, *Alice in Wonderland*, prior Gothic novels.
+
+And before that it was music – a fantasy being a composition not following any strict rules of form, with a strong grounding in improvisation.
+
+What interests me in fantasy stories is only the mysterious, placeless, and anonymous. To begin at the beginning (‘it was spring, moonless night in the small town, starless and bible-black’): mystery readers complain about Sherlock Holmes stories because they don’t make good mysteries from a puzzle perspective. i.e. there’s nothing in the text that might allow the reader to figure out the solution. A Holmes story is merely a spectator sport where Sherlock answers every question by reference to knowledge the reader doesn’t have. Many mystery aficionados hate this because they prefer Agatha Christie’s way of doing things, or what in Japan is called the honkaku style, where the reader can work out the mystery based on clues in the text before the narrator does. 
+
+To me, much fantasy suffers from the opposite problem. When Brandon Sanderson explains the rules of magic the work loses a significant fantastic element. Fantasies, once, by definition, had no rules. Further, the definition of magic is a process for which the rules are unknown. Once you learn and map its laws magic becomes mere science. That’s why technology insufficiently understood is indistinguishable from magic – because it is magic.
+
+Now apply that, not just to magic as an element of a story, but to every element. Once you formalise and explain everything, and everything assumes a comprehensible connection to our own reality, no mystery remains. At that point you’re really talking about science fiction, disguised as fantasy. (Gene Wolfe comes to mind).
+
+When you inspect much of what’s now called fantasy with the above in mind, you realise most of it simply isn’t. Much of it is settings without a point to be made. In detective terms, there are very well-defined rules with no game. Ironically, this is the sort of fantasy that’s inspired not by reality or by mythology but by computer games.
+
+I avoid a lot of works because I don’t want my work to be more than one layer removed from reality. I only really like work that’s based on direct observation. If my work is based on writing that itself is based on true observation, that’s fine – that’s one layer. You can achieve a mannered, artificial effect, when you want to, with just that. If you become accustomed to overly referential media that uses as its basis for reality nothing but other media, you end up with a tropey, unreal mess, so mannered and driven by meaningless custom that it may as well be a ritual of Castle Gormenghast. Consider most anime that’s made these days. It is based off, and psychologically built entirely from, other anime, so there’s nothing real about it and nobody acts like a real human being.
+
+I rely for my understanding of fantasy on earlier authors because they were free of the tropes of the genre they influenced. But it goes, for me, further back than that, to music – to the improvisational nature of the fantasia. In my view a story is not fantastic until the stakes are not understood, until the context is foggy, until there’s fear and danger around every corner, until the world is hidden and almost nobody can be truly trusted.
+
+*Dark Souls* is a fantasy on a first playthrough and a video game on every subsequent playthrough. The first few volumes of the manga *Shadows House* are a particularly excellent fantasy.
+
+The more a world is developed and the more the rules, physics and metaphysics are established, and the more history a character obtains (by virtue of living in that world and interacting with its objects and elements) the less fantastic and more quotidian it becomes. It’s a natural consequence of telling a story, giving context and making its characters relatable, that it becomes less fantastic. Even telling a water-cooler story – one starts with a headline, a statement without context, something fantastic. When it’s developed – of course it makes sense. But it loses the quality of freshness, of mystery, of unbalanced fear and joy, that is true fantasy.
+
+Two options to counter-act this are immediately apparent, which can keep the fantasy in place, at least for a while. Stories can either remain ambiguous/fantastic and ungrounded for their entire duration, or keep a reader constantly off-balance by increasing the scale and meaning of unfolding events. Neither approach is perfect. The first risks the story lacking meaning or wider significance (because it would never attach to anything real). The second risks lacking depth, never staying with any one idea long enough to develop it, or say something worth saying about it.
+
+There is a third solution, which is to give a character an ambiguous place in the world, in a fantastical, chaotic imaginary hierarchy, and an ambiguous goal they feel they have to complete, for personal reasons. And the nature of that goal must change when they approach it, to always escape their comprehension. But they continue to live and learn. Perhaps that life-like approach could keep the fantasy alive in a work. You say – that sounds like the first approach. And it is. But it seeks to ground a reader in a character, not in the world around them, and therefore it doesn’t matter what shape the world takes – so it can remain fantastic, dreamlike, dangerous. Peake’s *Boy in Darkness* did this, if I remember correctly. Certainly *Titus Awakes* did it.
