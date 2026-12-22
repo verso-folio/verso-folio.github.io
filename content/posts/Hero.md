@@ -15,16 +15,16 @@ There are two things I know.
 Knowing something is not the same as possessing a fact. I possess many facts. You would have those facts, too, if you’d read the books I’ve read. They’re immaterial. Anyone can pick them up. The Song dynasty of China lasted from 960 AD to 1279 AD. Alexios Komnenos was the Byzantine Emperor who asked for help from the Western Christians and this among other things caused them to kickstart the first Crusade in 1095 AD. Etc.
 
 
-But there are two things I know, and those are: firstly, that there are good and evil things in the world, and that the world is real and we are free; and secondly that, save the first thing, I know nothing.
+But there are two things I know, and those are: firstly, that there are good and evil things in the world, and that the world is real and we are free; and secondly, save the first thing, I know nothing.
 
 
 I wonder why it is that nothing is as it appears to be. 
 
 
-I've become familiar with a particular class of person, obsequious, outwardly obliging - “Oh, did something happen? Oh, that violated a moral standard. First, explain to me every little thing. Then deal with me poorly articulating it several times to increasingly high-ranked authorities. Actually, after all that talk, I think it’s better if we do this, this thing you didn’t ask for or about, that makes it easier on someone else…” (Shifting the onus). 
+I’ve become familiar with a particular class of person, obsequious, outwardly obliging - “Oh, did something happen? Oh, that violated a moral standard I have, and I assume you have – because I’m a good person and I assume you are, just like me. Let’s not solve this ourselves. First, explain to me the most irrelevant parts of the issue, with which only I take issue. Then deal with me poorly articulating it several times to increasingly high-ranked authorities, dragging you behind me. Actually, after all that talk, I think it’s better if we do this, this thing you didn’t ask for or about, that makes it easier on someone else…” (Shifting the onus) And then: “Aren’t we virtuous? Haven’t we solved the problem?” (Meaning: aren’t I virtuous for educating and helping you, you great clod).
 
 
-You never come away from these people feeling better about anything, no matter how polite they are. In fact, it’s because of how polite they are – that false politeness shifts the moral burden onto you. And of course, they’re all gossiping hypocrites.
+You never come away from these people feeling better about anything, no matter how polite they are. In fact, it’s because of how polite they are – that false politeness shifts the moral burden onto you. In my world perfect politeness is not to be trusted. And of course, such people as the above apparatchik all gossiping hypocrites.
 
 
 Some would have words weigh more than actions. This is probably because they’ve never seen virtue and don’t know what it is, and they want to be virtuous, and talking is easier than giving something up. 
@@ -98,7 +98,31 @@ A hero is someone with too many people inside him.
 I say ‘him’ for conciseness. Obviously the point is universally human.
 
 
-The below is an excerpt from some text by Otto Weininger. This is all I have read of him and I think it is quite true. 
+What does that mean, to have people inside oneself?
+
+
+Think of the saints, and think of the ancient gods. They have aspects, epithets, titles. Zeus Vrontaios - Zeus the Thunderer; Hermes Diaktoros - Hermes the Runner; Panagia Myrtidiotissa - Panagia of the Myrtles.
+
+
+But they can have more than one. Zeus is also Zeus Xenios - patron of strangers; or Nephelegeretes - Cloud-gatherer. Hermes is also called Angelos Athanaton - Messenger of the Immortals; Panagia is also called Panagia Fidousa - Panagia of the Snakes (relating to a local myth of Kefalonia).
+
+
+An aspect can be acknowledged with a name (Myrtidiotissa or Fidousa are good examples) can happen when the saint/god does something of great importance in a local area, or does a very specific thing (Akhilleus, the 'swift-footed', is called Podarkhon for that single quality). An epithet is given when that quality is so overwhelming, so significant, that it takes on a life of its own. Think of it like a reputation - it has a life outside of the figure to whom it's attached.
+
+
+In brief, the gods have different aspects, which reveal the wholeness of the identity through one moment, action or context. Humans have aspects too, and they're more or less developed depending on the person, but if they're true aspects they all point to the essential inner character. A hero is someone with a large number of very developed aspects. If you have the ability to fit in a number of different contexts, and you're being honestly yourself in all of them, you're more heroic - you take up more of the world. You have one face, one aspect, in one place, and you have another aspect elsewhere. But both are honest. It's not a conscious matter of putting on a mask, but an expansion of character such that, for example, the personality you demonstrate with your family is well-developed, your professional self is equally so, in a different way. So you have, for example, Jim the Uncle and Jim the Accountant. Same Jim different day...
+
+
+Some unfortunate friends of mine have actually earned epithets, some pagan, some Imperial, for particular outstanding qualities. As in, I refer to them by elaborate nicknames. But they exist beyond those aspects.
+
+
+Ask any modern Greek about a *paratsoukli* and you will see what has become of the tradition of Homeric epithets.
+
+
+But we were speaking of heroes more generally.
+
+
+The below is an excerpt from some text by Otto Weininger. This is all I have read of him and I think it is quite true, but misapplied.
 
 
 “Universality is the distinguishing mark of genius. There is no such thing as a special genius, a genius for mathematics, or for music, or even for chess, but only a universal genius. The genius is a man who knows everything without having learned it.
