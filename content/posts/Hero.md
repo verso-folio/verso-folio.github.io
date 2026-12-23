@@ -107,13 +107,16 @@ Think of the saints, and think of the ancient gods. They have aspects, epithets,
 But they can have more than one. Zeus is also Zeus Xenios - patron of strangers; or Nephelegeretes - Cloud-gatherer. Hermes is also called Angelos Athanaton - Messenger of the Immortals; Panagia is also called Panagia Fidousa - Panagia of the Snakes (relating to a local myth of Kefalonia).
 
 
-An aspect can be acknowledged with a name (Myrtidiotissa or Fidousa are good examples) can happen when the saint/god does something of great importance in a local area, or does a very specific thing (Akhilleus, the 'swift-footed', is called Podarkhon for that single quality). An epithet is given when that quality is so overwhelming, so significant, that it takes on a life of its own. Think of it like a reputation - it has a life outside of the figure to whom it's attached.
+An aspect is acknowledged with a name. Names are given when the saint/god does something of great importance in a local area, or does a very specific thing, or has a special degree of skill that surpasses everyone else's ability in that area (Akhilleus, the 'swift-footed', is called Podarkhon for that single quality). An epithet is given when one quality is so overwhelming, so significant, that it takes on a life of its own apart from the person who has it.
 
 
-In brief, the gods have different aspects, which reveal the wholeness of the identity through one moment, action or context. Humans have aspects too, and they're more or less developed depending on the person, but if they're true aspects they all point to the essential inner character. A hero is someone with a large number of very developed aspects. If you have the ability to fit in a number of different contexts, and you're being honestly yourself in all of them, you're more heroic - you take up more of the world. You have one face, one aspect, in one place, and you have another aspect elsewhere. But both are honest. It's not a conscious matter of putting on a mask, but an expansion of character such that, for example, the personality you demonstrate with your family is well-developed, your professional self is equally so, in a different way. So you have, for example, Jim the Uncle and Jim the Accountant. Same Jim different day...
+In brief, the gods have different aspects, which reveal the wholeness of the identity through one moment, action or context. Humans have aspects too, and they're more or less developed depending on the person. If they're true aspects they all point to the essential inner character. 
 
 
-Some unfortunate friends of mine have actually earned epithets, some pagan, some Imperial, for particular outstanding qualities. As in, I refer to them by elaborate nicknames. But they exist beyond those aspects.
+A hero is someone with a large number of very developed aspects. If you have the ability to fit in a number of different contexts, and you're being honestly yourself in all of them, you're more 'heroic' - you take up more of the world. You have one face, one aspect, in one place, and you have another aspect elsewhere. But both are honest. It's not a conscious matter of putting on a mask, but an expansion of character such that, for example, the personality you demonstrate with your family is well-developed, and your professional self is equally so, in a different way. So you have, for example, Jim the Uncle and Jim the Accountant. Same Jim different day...
+
+
+Some unfortunate friends of mine have actually earned epithets, some pagan, some Imperial, for particular outstanding qualities. Basically this means I refer to them by elaborate nicknames. But they exist beyond those aspects of course.
 
 
 Ask any modern Greek about a *paratsoukli* and you will see what has become of the tradition of Homeric epithets.
