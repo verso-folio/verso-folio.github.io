@@ -85,40 +85,53 @@ All these people going about in the world chasing only their goals for their own
 Everything that exists justifies its existence against oblivion. A hero justifies himself more than others.
 
 
-A hero is not a morally good figure, but a figure holding many souls within the one self.
+What follows is the same statement, made three different ways:
 
 
-A hero is created by solitude, by the desire to expand that self into the vacuum. 
+- A hero is not a morally good figure, but a figure holding many souls within the one self.
 
+- A hero is created by solitude, by the desire to expand that self into the vacuum. 
 
-A hero exists in a larger quantity than others.
+- A hero exists in a larger quantity than others.
 
 
 His actions are either better or worse than the mean of humanity – he is never in the middle of the curve. In fact, I will revise this statement – his actions are both better and worse. The same action, at the same time.
 
 
-A hero is someone with too many people inside him.
+*Digression - the hypocrisy of heroism*
 
 
-I say ‘him’ for conciseness. Obviously the point is universally human.
+I think the impressions one has of others are to a large extent projection. This applies just as much to me as to anyone else. And – it’s not what goes into you that defiles you. It’s what comes out. For this reason I try to think well of others.
 
 
-What does that mean, to have people inside oneself?
+I think a person isn’t complete until they can imagine themselves doing everything – until they can visualise themselves committing all the atrocities humanity has committed. I know I can. I have watched myself by my mind’s eye committing every crime. Please stop reading and think about that for a moment. Perhaps you think it’s monstrous? And next time we meet, you won’t be able to meet my eye. That would be a sad thing indeed no matter who you are. Perhaps you believe you’re different, you’re incapable of evil? This is a corollary to the belief that others, who commit evil, have lost an essential human quality, which you believe you have. To assume you are above an action is to assume that those who have committed it are below you on the scale of humanity. To believe such makes you a dangerous person. You can easily be convinced to hate those people. And ostracise them. Or kill them.
 
 
-Think of the saints, and think of the ancient gods. They have aspects, epithets, titles. Some examples: Zeus Vrontaios - Zeus the Thunderer; Hermes Diaktoros - Hermes the Runner; Panagia Myrtidiotissa - Panagia of the Myrtles.
+When someone dehumanises their enemy in that way, I stop trusting them. They are the dangerous kind of hypocrite. To live a proper and full life you must accept that you are capable of evil. The world is a hypocritical place, and everything is upside down: to avoid committing evil, you must first understand you are capable of it. The kind of person I described above, who moves problems around instead of solving them, doesn't understand this at all.
 
 
-But they can have more than one. Zeus is also Zeus Xenios - patron of strangers; or Nephelegeretes - Cloud-gatherer. Hermes is also called Angelos Athanaton - Messenger of the Immortals; Panagia is also called Panagia Fidousa - Panagia of the Snakes (relating to a local myth of Kefalonia). Each of these three figures has hundreds of epithets; I just picked some nice-sounding ones for our purpose.
+People talk about ‘deep characters’ and ‘heroes.’ What is a hero? In the opening title crawl of Star Wars Episode III, it’s remarked there are ‘heroes on both sides’. People who don’t know anything tend to mock this statement because they think a hero is synonymous with a protagonist. A hero is not a protagonist. The word is Greek; it should put one in mind immediately of the Trojan War, with Achilles on one side and Hector on the other – both heroes. And to this day, due to his even-handed treatment of the event, there is doubt as to whether Homer was in fact Greek or Trojan.
 
 
-An aspect is acknowledged with a name. Names are given when the saint/god does something of great importance in a local area, or does a very specific thing, or has a special degree of skill that surpasses everyone else's ability in that area (Akhilleus, the 'swift-footed', is called Podarkhon for that single quality). An epithet is given when one quality is so overwhelming, so significant, that it takes on a life of its own apart from the person who has it.
+A hero is someone who exists more than others. There’s more of this person filling the available space of the universe; they exist more. They are more intense in whatever they do, but that’s just an outer manifestation. The truth is they have great souls.
 
 
-In brief, the gods have different aspects, which reveal the wholeness of the identity through one moment, action or context. Humans have aspects too, and they're more or less developed depending on the person. If they're true aspects they all point to the essential inner character. 
+What does it mean to 'exist more'?
 
 
-A hero is someone with a large number of very developed aspects. If you have the ability to fit in a number of different contexts, and you're being honestly yourself in all of them, you're more 'heroic' - you take up more of the world. You have one face, one aspect, in one place, and you have another aspect elsewhere. But both are honest. It's not a conscious matter of putting on a mask, but an expansion of character such that, for example, the personality you demonstrate with your family is well-developed, and your professional self is equally so, in a different way. So you have, for example, Jim the Uncle and Jim the Accountant. Same Jim different day...
+As you get older, you find there are parts of you that only activate at certain times. I think the easiest example of this is the ‘professional self’. Many people have a different personality, different boundaries, different values, to what they choose to show in the course of business. So they have ‘professional’ and ‘personal’ selves. And as you get older, your experience in both of those areas grows to ‘take up the area, or the memory’ of a ‘full person’ so you effectively carry two different faces. 
+
+
+Now let us call those faces ‘aspects’. You have a ‘professional aspect’. And those with whom you work know you entirely through that aspect. To them that’s you. They can’t comprehend the rest, hidden by the various sides of your personality. And the more of ‘you’ exists, the more heroic you are, the more aspects you have. Sooner or later you might be so heroic that your aspects are named, and are considered separate from you. That’s divine territory. Zeus Bringer of Thunder, Zeus Lord of Flies, Zeus Diktaios. Or as the Orthodox would know – Panayia Myrtidiotissa, Panayia Fidousa. 
+
+
+This is, possibly, one meaning of ‘made in the image of god.’ It’s that we have aspects that are full-blown personalities, that we have incomprehensible essences, that we are in a sense ‘worshipped, frozen, made divine’ by the limited perceptions of our peers.
+
+
+Some politicians have been heroes. But they were sacrificed, in the following way: by becoming politicians. By becoming powerful, and public property, they traded their selves. The amount of power someone holds is inversely proportional to the amount of time he can afford to be himself, i.e. not be driven by the necessity of ruling over others and making significant choices. At least – this applies to a good politician. All this person’s time is spent on necessary – pressing – public things. Power has an inverse relationship with the amount someone can afford to express himself. Malcolm Tucker: his job wears him like a skin.
+
+
+Counterpoint: dictators can be whoever they want. A paradox. But – well, they’re often not good rulers, are they.
 
 
 Some unfortunate friends of mine have actually earned epithets, some pagan, some Imperial, for particular outstanding qualities. Basically this means I refer to them by elaborate nicknames. But they exist beyond those aspects of course.
@@ -128,6 +141,9 @@ Ask any modern Greek about a *paratsoukli* and you will see what has become of t
 
 
 But we were speaking of heroes more generally.
+
+
+Heroes take more space than others, and justify it by being exceptional, or insane (but I repeat myself). They are barbaric because they are more themselves. For more on barbarism see my second essay on the law.
 
 
 The below is an excerpt from some text by Otto Weininger. This is all I have read of him and I think it is quite true, but misapplied.
