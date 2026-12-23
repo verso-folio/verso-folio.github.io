@@ -9,6 +9,9 @@ categories: ["Essays"]
 **Hypocrisy**
 
 
+*(updated 23.12.2026)*
+
+
 There are two things I know.
 
 
@@ -24,7 +27,7 @@ I wonder why it is that nothing is as it appears to be.
 I’ve become familiar with a particular class of person, obsequious, outwardly obliging - “Oh, did something happen? Oh, that violated a moral standard I have, and I assume you have – because I’m a good person and I assume you are, just like me. Let’s not solve this ourselves. First, explain to me the most irrelevant parts of the issue, with which only I take issue. Then deal with me poorly articulating it several times to increasingly high-ranked authorities, dragging you behind me. Actually, after all that talk, I think it’s better if we do this, this thing you didn’t ask for or about, that makes it easier on someone else…” (Shifting the onus) And then: “Aren’t we virtuous? Haven’t we solved the problem?” (Meaning: aren’t I virtuous for educating and helping you, you great clod).
 
 
-You never come away from these people feeling better about anything, no matter how polite they are. In fact, it’s because of how polite they are – that false politeness shifts the moral burden onto you. In my world perfect politeness is not to be trusted. And of course, such people as the above apparatchik all gossiping hypocrites.
+You never come away from these people feeling better about anything, no matter how polite they are. In fact, it’s because of how polite they are – that false politeness shifts the moral burden onto you. In my world perfect politeness is not to be trusted. And of course, such people as the above apparatchik are all gossiping hypocrites.
 
 
 Some would have words weigh more than actions. This is probably because they’ve never seen virtue and don’t know what it is, and they want to be virtuous, and talking is easier than giving something up. 
@@ -35,7 +38,9 @@ The nature of the world is inverted; virtue appears vice. And versa.
 
 Hypocrisy manifests in all. In some it is a good kind, in others bad. Good hypocrisy is when someone does a good thing in the knowledge they are a sinner. In doing the good thing, they believe they are lying, hiding their true self, and attempting to compensate for their inner evil – not realising this is the act that counteracts that very evil. 
 
+
 Negative hypocrisy is when a person pretends at virtue and is lazy, evil, full of hatred, etc.
+
 
 The secret to success is of course to fail every day. This is a motivational truism hijacked by leagues of professional scammers. Despite two thousand years of Christendom it is less well known that:
 
@@ -65,10 +70,10 @@ Every day of life is practice for death. And death of course is not the end but 
 Of course, I can’t just tell you this. The only way to teach is to remain silent…I have to try to demonstrate the above through pure action. I don’t even expect you, reader, to understand this explanation, to be quite honest.
 
 
-Still less would I expect a careless observer to understand it! If you feel you have the ability to comment accurately on my personality and behaviour, you have failed to understand! The same goes for me, on you.
+Still less would I expect a careless observer to understand it! If you feel you have the ability to comment accurately on anyone's personality and behaviour, you have failed to understand them! The same goes for me. I don't know. I simply do not know. My ideas are interpretations.
 
 
-This is a necessary paradox of my behaviour. For one must live hidden. That statement by Epicurus isn't a moral dictate but a description. It is the nature of things.
+This is a necessary paradox of our behaviour. For one must live hidden. That statement by Epicurus isn't a moral dictate but a description. It is the nature of things.
 
 
 All these people going about in the world chasing only their goals for their own benefit are like people who walk everywhere backwards. They’re facing the wrong way and running blind, as fast as they can on their heels. If they just turned around, did everything they do while focused on what’s really important, they’d be so much more effective. Forget yourself. That is the only way to get anywhere or complete anything for your own sake. Your gaze must be totally outwardly directed. And you must seek with all your might to inhabit the mind of the other. Anyone who lifts his fork to feed the person across the table, rather than trying to feed himself – that person is virtuous.
@@ -101,10 +106,10 @@ I say ‘him’ for conciseness. Obviously the point is universally human.
 What does that mean, to have people inside oneself?
 
 
-Think of the saints, and think of the ancient gods. They have aspects, epithets, titles. Zeus Vrontaios - Zeus the Thunderer; Hermes Diaktoros - Hermes the Runner; Panagia Myrtidiotissa - Panagia of the Myrtles.
+Think of the saints, and think of the ancient gods. They have aspects, epithets, titles. Some examples: Zeus Vrontaios - Zeus the Thunderer; Hermes Diaktoros - Hermes the Runner; Panagia Myrtidiotissa - Panagia of the Myrtles.
 
 
-But they can have more than one. Zeus is also Zeus Xenios - patron of strangers; or Nephelegeretes - Cloud-gatherer. Hermes is also called Angelos Athanaton - Messenger of the Immortals; Panagia is also called Panagia Fidousa - Panagia of the Snakes (relating to a local myth of Kefalonia).
+But they can have more than one. Zeus is also Zeus Xenios - patron of strangers; or Nephelegeretes - Cloud-gatherer. Hermes is also called Angelos Athanaton - Messenger of the Immortals; Panagia is also called Panagia Fidousa - Panagia of the Snakes (relating to a local myth of Kefalonia). Each of these three figures has hundreds of epithets; I just picked some nice-sounding ones for our purpose.
 
 
 An aspect is acknowledged with a name. Names are given when the saint/god does something of great importance in a local area, or does a very specific thing, or has a special degree of skill that surpasses everyone else's ability in that area (Akhilleus, the 'swift-footed', is called Podarkhon for that single quality). An epithet is given when one quality is so overwhelming, so significant, that it takes on a life of its own apart from the person who has it.
